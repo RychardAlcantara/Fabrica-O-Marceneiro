@@ -83,3 +83,6 @@ Todas as cores, gradientes e sombras são definidas como tokens semânticos em `
 
 Meta tags, Open Graph e Twitter Card configurados em `src/routes/__root.tsx`.
 
+## Deploy
+
+Projeto pronto para deploy via Lovable (Cloudflare Workers). Basta publicar pelo botão **Publish** no editor.
